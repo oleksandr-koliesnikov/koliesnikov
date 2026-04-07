@@ -1,0 +1,12 @@
+1737758804
+O:39:"Grav\Common\Flex\Types\Pages\PageObject":4:{s:4:"type";s:5:"pages";s:3:"key";s:25:"blog/just-some-text-today";s:8:"elements";a:4:{s:4:"root";b:0;s:6:"header";a:6:{s:5:"title";s:20:"Just Some Text Today";s:4:"date";s:16:"13:34 06/23/2014";s:13:"continue_link";b:0;s:6:"author";s:11:"Andy Rhuker";s:11:"description";s:63:"Feugiat interdum sed commodo ipsum consequat dolor nullam metus";s:8:"taxonomy";a:2:{s:8:"category";s:4:"blog";s:3:"tag";a:1:{i:0;s:7:"journal";}}}s:11:"frontmatter";s:217:"title: Just Some Text Today
+date: 13:34 06/23/2014 
+continue_link: false
+author: Andy Rhuker
+description: Feugiat interdum sed commodo ipsum consequat dolor nullam metus
+taxonomy:
+    category: blog
+    tag: [journal]";s:8:"markdown";s:400:"> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec ultricies tristique nulla et mattis. Phasellus id massa eget nisl congue blandit sit amet id ligula. Praesent et nulla eu augue tempus sagittis. Mauris faucibus nibh et nibh cursus in vestibulum sapien egestas. Curabitur ut lectus tortor. Sed ipsum eros, egestas ut eleifend non, elementum vitae eros. 
+> -- <cite> Ronald Wade</cite>
+
+";}s:7:"storage";a:6:{s:3:"key";s:25:"blog/just-some-text-today";s:11:"storage_key";s:28:"01.blog/just-some-text-today";s:8:"template";s:4:"item";s:17:"storage_timestamp";i:1737752318;s:8:"markdown";a:1:{s:0:"";a:1:{s:4:"item";i:1737220240;}}s:8:"checksum";s:32:"c3f31e69e953b6f6a3364aab0482e275";}}

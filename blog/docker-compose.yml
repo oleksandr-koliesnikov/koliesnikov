@@ -1,0 +1,10 @@
+version: '3.7'
+services:
+  grav:
+    build: .
+    container_name: grav
+    ports:
+      - "8080:80"
+    volumes:
+      - ./grav:/var/www/html
+    restart: always

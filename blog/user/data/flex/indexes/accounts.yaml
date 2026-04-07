@@ -1,0 +1,9 @@
+version: '1.2'
+timestamp: 1737762730
+count: 1
+index:
+  alex:
+    storage_key: alex
+    storage_timestamp: 1737761142
+    key: alex
+    email: olexkol44@gmail.com

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LinkedIn Callback</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            padding: 20px;
+            text-align: center;
+        }
+        h1 {
+            color: #4CAF50;
+        }
+        p {
+            font-size: 18px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Авторизация через LinkedIn успешна!</h1>
+    <p>Теперь обрабатываем код авторизации...</p>
+
+    <div id="result"></div>
+
+    <script>
+        // Получаем код авторизации из URL
+        const urlParams = new URLSearchParams(window.location.search);
+        const code = urlParams.get('code');
+
+        // Элемент для вывода результата
+        const resultElement = document.getElementById('result');
+
+        if (code) {
+            // Отправляем код авторизации на сервер для получения токена
+            fetch('https://koliesnikov.com/api/get-linkedin-token.php', {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json'
+                },
+                body: JSON.stringify({ code: code })
+            })
+            .then(response => response.json())
+            .then(data => {
+                if (data.error) {
+                    // Если произошла ошибка при получении токена
+                    resultElement.innerHTML = `<p style="color: red;">Ошибка: ${data.error}</p>`;
+                } else {
+                    // Токен успешно получен
+                    resultElement.innerHTML = `<p>Токен успешно получен!</p><pre>${JSON.stringify(data, null, 2)}</pre>`;
+                    console.log('Токен:', data);
+                }
+            })
+            .catch(error => {
+                // Обработка ошибок
+                resultElement.innerHTML = `<p style="color: red;">Произошла ошибка при получении токена: ${error.message}</p>`;
+                console.error('Ошибка при получении токена:', error);
+            });
+        } else {
+            // Если код авторизации отсутствует
+            resultElement.innerHTML = `<p style="color: red;">Код авторизации отсутствует в URL.</p>`;
+            console.error('Код авторизации отсутствует в URL');
+        }
+    </script>
+
+</body>
+</html>
